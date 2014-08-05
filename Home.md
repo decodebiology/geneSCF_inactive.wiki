@@ -5,13 +5,24 @@ Gene Set Clustering based on Functional annotation
 
 This tool serves as command line tool for clustering the list of genes given by the users based on functional annotation (<a href="http://geneontology.org/">Geneontology</a>, <a href="http://www.genome.jp/kegg/">KEGG</a>, <a href="http://www.biocarta.com/">BIOCARTA</a> and <a href="http://www.reactome.org/">REACTOME</a>). It require gene list in the form of Entrez Gene ID or Official gene symbols (RefSeq) as a input.
 
-<h4>Gene Ontology<h4><br>
-<p>
-Gene ontology is an database with collection of genes with their biological functions.
-</p>
+<h4>Gene Ontology</h4><br>
+
+Gene ontology is an database with collection of genes with their biological functions.<br>
+
 <img src="http://www.kandurilab.org/bioinformatics/github/geneSCF/geneontology.png" alt="flowchart" width="300" height="180">
 <br><br>
 <a href="http://geneontology.org/page/ontology-documentation">More information geneontology</a>
+
+<h4>Biocarta, REACTOME and KEGG</h4><br>
+
+Collection of biological pathways.<br>
+
+<h4>Output files</h4>
+
+The output file will be tab-separated format (.tsv) with  ## columns.
+
+1) Genes : List of genes involved in corresponding function.
+2) 
 
 <h4>References</h4>
 
