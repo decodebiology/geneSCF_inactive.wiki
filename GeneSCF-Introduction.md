@@ -16,4 +16,4 @@ Gene ontology is an database with collection of genes with their biological func
 Collection of biological pathways.<br>
 
 <br>
-<a href="https://github.com/santhilalsubhash/geneSCF/wiki">&#60;BACK</a>&#32;&#124;&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Output">NEXT&#62;</a>
+<a href="https://github.com/santhilalsubhash/geneSCF/wiki">&#60;BACK</a>&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki">HOME&#62;</a>&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Output">NEXT&#62;</a>
