@@ -2,5 +2,17 @@
 
 The output file will be tab-separated format (.tsv) with  ## columns.
 
-1) Genes : List of genes involved in corresponding function.
-2) 
+######Genes:
+Clustered list of genes involved in corresponding biological function.
+######Process: 
+Biological function either <a href="http://geneontology.org/">Geneontology</a>, <a href="http://www.genome.jp/kegg/">KEGG</a>, <a href="http://www.biocarta.com/">BIOCARTA</a> or <a href="http://www.reactome.org/">REACTOME</a>
+######GO:Class: 
+######num_of_Genes: 
+######P-value: 
+######EASE (<a href="http://david.abcc.ncifcrf.gov/content.jsp?file=functional_annotation.html#fisher">Refer</a>) : 
+######Benjamini and Hochberg (FDR): 
+######Hommel singlewise process: 
+######Bonferroni single-step process: 
+######Hommel singlewise process: 
+######Hochberg step-up process: 
+######Benjamini and Yekutieli: 
