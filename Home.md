@@ -1,5 +1,7 @@
 Welcome to the geneSCF wiki!
 
+<a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Introduction">NEXT&#62;</a>
+<br>
 # Documentation for geneSCF
 
 <ol>
