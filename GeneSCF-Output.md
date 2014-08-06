@@ -1,6 +1,6 @@
 # GeneSCF Output
 
-The output file will be tab-separated format (.tsv) with  ## columns.
+The output file will be tab-separated format (.tsv) with 12 columns listed.
 
 ######Genes:
 Clustered list of genes involved in corresponding biological function.
