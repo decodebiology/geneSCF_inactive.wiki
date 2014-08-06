@@ -7,4 +7,4 @@ Welcome to the geneSCF wiki!
 <li><a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Output">Explanation of Output</a></li>
 </ol>
 <br>
-<a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Output">NEXT&#62;</a>
+<a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Introduction">NEXT&#62;</a>
