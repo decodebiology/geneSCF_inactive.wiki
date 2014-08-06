@@ -11,7 +11,7 @@ Gene ontology is an database with collection of genes with their biological func
 
 <img src="http://www.kandurilab.org/bioinformatics/github/geneSCF/geneontology.png" alt="flowchart" width="300" height="180">
 <br><br>
-<a href="http://geneontology.org/page/ontology-documentation">More information geneontology</a>
+<a href="http://geneontology.org/page/ontology-documentation" target="new">More information geneontology</a>
 
 <h4>Biocarta, REACTOME and KEGG</h4><br>
 
