@@ -28,4 +28,4 @@ Statistical significance
 Statistical significance
 
 <br>
-<a href="https://github.com/santhilalsubhash/geneSCF/wiki">&#60;BACK</a>&#32;&#124;&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Output">NEXT&#62;</a>
+<a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Introduction">&#60;BACK</a>&#32;&#124;&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Output">NEXT&#62;</a>
