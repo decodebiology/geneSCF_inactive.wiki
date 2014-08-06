@@ -7,9 +7,9 @@ The output file will be tab-separated format (INFILE_TYPE_DB_functional_classifi
 ######Genes:
 Clustered list of genes involved in corresponding biological function.
 ######Process: 
-Name of the biological functions either <a href="http://geneontology.org/">Geneontology</a>, <a href="http://www.genome.jp/kegg/">KEGG</a>, <a href="http://www.biocarta.com/">BIOCARTA</a> or <a href="http://www.reactome.org/">REACTOME</a>.
+Name of the biological functions either <a href="http://geneontology.org/" target="new">Geneontology</a>, <a href="http://www.genome.jp/kegg/" target="new">KEGG</a>, <a href="http://www.biocarta.com/" target="new">BIOCARTA</a> or <a href="http://www.reactome.org/" target="new">REACTOME</a>.
 ######GO:Class: 
-Type of database either from <a href="http://geneontology.org/">Geneontology</a>, <a href="http://www.genome.jp/kegg/">KEGG</a>, <a href="http://www.biocarta.com/">BIOCARTA</a> or <a href="http://www.reactome.org/">REACTOME</a>.
+Type of database either from <a href="http://geneontology.org/" target="new">Geneontology</a>, <a href="http://www.genome.jp/kegg/" target="new">KEGG</a>, <a href="http://www.biocarta.com/" target="new">BIOCARTA</a> or <a href="http://www.reactome.org/" target="new">REACTOME</a>.
 ######num_of_Genes: 
 Number of genes from user provided input list involved in corresponding biological function.
 ######P-value: 
