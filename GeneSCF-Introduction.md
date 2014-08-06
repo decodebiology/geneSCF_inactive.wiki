@@ -3,7 +3,7 @@
 # Documentation for geneSCF
 ## Gene Set Clustering based on Functional annotation
 
-This tool serves as command line tool for clustering the list of genes given by the users based on functional annotation (<a href="http://geneontology.org/">Geneontology</a>, <a href="http://www.genome.jp/kegg/">KEGG</a>, <a href="http://www.biocarta.com/">BIOCARTA</a> and <a href="http://www.reactome.org/">REACTOME</a>). It require gene list in the form of Entrez Gene ID or Official gene symbols (RefSeq) as a input.
+This tool serves as command line tool for clustering the list of genes given by the users based on functional annotation (<a href="http://geneontology.org/" target="new">Geneontology</a>, <a href="http://www.genome.jp/kegg/" target="new">KEGG</a>, <a href="http://www.biocarta.com/" target="new">BIOCARTA</a> or <a href="http://www.reactome.org/" target="new">REACTOME</a>). It require gene list in the form of Entrez Gene ID or Official gene symbols (RefSeq) as a input.
 
 <h4>Gene Ontology</h4><br>
 
