@@ -5,15 +5,24 @@ The output file will be tab-separated format (.tsv) with 12 columns listed.
 ######Genes:
 Clustered list of genes involved in corresponding biological function.
 ######Process: 
-Name of the biological functions either <a href="http://geneontology.org/">Geneontology</a>, <a href="http://www.genome.jp/kegg/">KEGG</a>, <a href="http://www.biocarta.com/">BIOCARTA</a> or <a href="http://www.reactome.org/">REACTOME</a>
+Name of the biological functions either <a href="http://geneontology.org/">Geneontology</a>, <a href="http://www.genome.jp/kegg/">KEGG</a>, <a href="http://www.biocarta.com/">BIOCARTA</a> or <a href="http://www.reactome.org/">REACTOME</a>.
 ######GO:Class: 
-Type of database either from <a href="http://geneontology.org/">Geneontology</a>, <a href="http://www.genome.jp/kegg/">KEGG</a>, <a href="http://www.biocarta.com/">BIOCARTA</a> or <a href="http://www.reactome.org/">REACTOME</a>
+Type of database either from <a href="http://geneontology.org/">Geneontology</a>, <a href="http://www.genome.jp/kegg/">KEGG</a>, <a href="http://www.biocarta.com/">BIOCARTA</a> or <a href="http://www.reactome.org/">REACTOME</a>.
 ######num_of_Genes: 
+Number of genes from user provided input list involved in corresponding biological function.
 ######P-value: 
+Statistical significance
 ######EASE (<a href="http://david.abcc.ncifcrf.gov/content.jsp?file=functional_annotation.html#fisher">Refer</a>) : 
+Statistical significance
 ######Benjamini and Hochberg (FDR): 
+Statistical significance
 ######Hommel singlewise process: 
+Statistical significance
 ######Bonferroni single-step process: 
+Statistical significance
 ######Hommel singlewise process: 
+Statistical significance
 ######Hochberg step-up process: 
+Statistical significance
 ######Benjamini and Yekutieli: 
+Statistical significance
