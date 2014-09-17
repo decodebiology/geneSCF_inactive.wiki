@@ -30,7 +30,7 @@ n21 = _d_-_x_ = User supplied genes NOT involved in specific biological function
 
 n12 = _k_ = Total genes in specific biological function ; 
 
-n22 = _N_ - [ _k_+_d_ ] = All genes from the genome (Background Default: 30,000 [<a href="http://www.ncbi.nlm.nih.gov/pubmed/?term=15496913">PMID:15496913</a>]) except those involved in specific biological function and deregulated ; 
+n22 = _N_ - [ _k_+_d_ ] = All genes from the genome (Background Default: 30,000 [<a href="http://www.ncbi.nlm.nih.gov/pubmed/?term=15496913" target="new">PMID:15496913</a>]) except those involved in specific biological function and deregulated ; 
 
 npp = _N_ ; All genes from the genome (background=30,000).
 
