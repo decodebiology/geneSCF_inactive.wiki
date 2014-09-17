@@ -17,13 +17,9 @@ _k_ = genes involved in specific biological function
 _N_ = total genes in background
 
 
-n11 = _x_
-
-n21 = _d_-_x_
-
-n12 = _K_-_x_
-
-n22 = _N_-_d_-_k_+_m_
-
-npp = _N _
+n11 = _x_ ; 
+n21 = _d_-_x_ ; 
+n12 = _K_-_x_ ; 
+n22 = _N_-_d_-_k_+_m_ ; 
+npp = _N _ ; 
 
