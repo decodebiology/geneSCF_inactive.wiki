@@ -21,7 +21,7 @@ _./geneSCF <OPTIONS> -i=<INPUT FILE> -o=<OUTPUT PATH/FOLDER> -db=<GO_all|GO_BP|G
 
 ### OPTIONS
 <table>
-
+<tr><th>Parameters</th><th>Description</th></tr>
 <tr><td>[-i= | --infile=]</td><td>Input file contains list of Entrez GeneIDs or OFFICIAL GENE SYMBOLS.
 			The genes must be new lines seperated (One gene per line).</td></tr>
 
