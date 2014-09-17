@@ -9,9 +9,9 @@ A Fisher's Exact Test is used to find the p-value of enriched biological functio
 
 Where,
 
-_x_ = Overlapped genes
-
 _d_ = total deregulated gene (User supplied gene list)
+
+_x_ = User supplied genes involved in specific biological function
 
 _k_ = genes involved in specific biological function
 
