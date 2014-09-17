@@ -12,6 +12,9 @@ Name of the biological functions either <a href="http://geneontology.org/" targe
 Type of database either from <a href="http://geneontology.org/" target="new">Geneontology</a>, <a href="http://www.genome.jp/kegg/" target="new">KEGG</a>, <a href="http://www.biocarta.com/" target="new">BIOCARTA</a> or <a href="http://www.reactome.org/" target="new">REACTOME</a>.
 ######num_of_Genes: 
 Number of genes from user provided input list involved in corresponding biological function.
+
+######Statistical significance
+---------------------------------------------------------
 ######P-value: 
 Statistical significance
 ######EASE (<a href="http://david.abcc.ncifcrf.gov/content.jsp?file=functional_annotation.html#fisher" target="new">Refer</a>) : 
