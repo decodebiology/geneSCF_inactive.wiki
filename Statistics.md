@@ -8,13 +8,22 @@ A Fisher's Exact Test is used to find the p-value of enriched biological functio
 </table>
 
 Where,
-x=Overlapped genes
-d=total deregulated gene (User supplied gene list)
-k=genes involved in specific KEGG pathway
-N=total genes in background
+_x_=Overlapped genes
 
-n11 = x
-n21=d-x
-n12=K-x
-n22=N-d-k+m
-npp=N 
+_d_=total deregulated gene (User supplied gene list)
+
+_k_=genes involved in specific biological function
+
+_N_=total genes in background
+
+
+n11 = _x_
+
+n21=_d_-_x_
+
+n12=_K_-_x_
+
+n22=_N_-_d_-_k_+_m_
+
+npp=_N _
+
