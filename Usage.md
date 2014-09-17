@@ -17,7 +17,7 @@ You will get output in './test/output/' directory.
 
 ## Usage: 
 
-./geneSCF <OPTIONS> -i=<INPUT FILE> -o=<OUTPUT PATH/FOLDER> -db=<GO_all|GO_BP|GO_MF|GO_CC|KEGG|REACTOME>
+./geneSCF &lt;OPTIONS&gt; -i=&lt;INPUT FILE&gt; -o=&lt;OUTPUT PATH/FOLDER&gt; -db=&lt;GO_all|GO_BP|GO_MF|GO_CC|KEGG|REACTOME&gt;
 
 ### OPTIONS
 <table cellpadding="10" cellspacing="10" style="width: 100%;">
