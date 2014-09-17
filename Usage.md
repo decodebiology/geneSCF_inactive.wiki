@@ -8,7 +8,7 @@ No installation required
 
 ## Run test dataset:
 
-Run command
+ Run command
 
 _./test_geneSCF_
 
