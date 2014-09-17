@@ -20,9 +20,9 @@ _N_ = total genes in background
 
 n11 = _x_ = User supplied genes involved in specific biological function ; 
  
-n21 = _d_-_x_ = User supplied genes NOT involved in specific pathway ; 
+n21 = _d_-_k_ = User supplied genes NOT involved in specific pathway ; 
 
-n12 = _K_-_x_ = Total genes involved in specific pathway ; 
+n12 = _k_-_x_ = Total genes involved in specific pathway ; 
 
 n22 = _N_-_d_-_k_+_m_ = All genes from the genome (background=30,000) except those involved in specific pathway N-d-k+m ; 
 
