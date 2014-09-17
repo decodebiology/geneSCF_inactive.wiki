@@ -2,11 +2,11 @@
 ----------------------------------------------------------------------------
 
 
-## INSTALL:
+## INSTALL
 
 No installation required
 
-## Run test dataset:
+## Run test dataset
 
  Run command
 
@@ -15,7 +15,7 @@ _./test_geneSCF_
 You will get output in './test/output/' directory.
 
 
-## Usage: 
+## Usage
 
 ./geneSCF &lt;OPTIONS&gt;&#32;&#32; -i=&lt;INPUT FILE&gt;&#32;&#32; -o=&lt;OUTPUT PATH/FOLDER&gt;&#32;&#32; -db=&lt;GO_all|GO_BP|GO_MF|GO_CC|KEGG|REACTOME&gt;
 
