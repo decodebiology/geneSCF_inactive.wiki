@@ -1,4 +1,4 @@
-## P-value calculation ## 
+## P-value calculation
 
 A Fisher's Exact Test is used to find the p-value of enriched biological functions for set of genes using available PERL modules.  
 
@@ -32,7 +32,7 @@ n22 = N - [ _k_+_d_ ] = All genes from the genome (background=30,000) except tho
 npp = _N_ ; All genes from the genome (background=30,000).
 
 
-## False discovery rate ##
+## False discovery rate
 
 This tool uses different methods to correct the above P-values using available PERL modules. The list of modules used is:
 
