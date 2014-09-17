@@ -6,7 +6,8 @@ Welcome to the geneSCF wiki!
 
 <ol>
 <li><a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Introduction">Introduction</a></li>
-<li><a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Output">Explanation of Output</a></li>
+<li><a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Output">Explanation of Output</a>
+<li><a href="https://github.com/santhilalsubhash/geneSCF/wiki/Statistical-methods-used">Statistics used</a></li>
 </ol>
 <br>
 <a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Introduction">NEXT&#62;</a>
