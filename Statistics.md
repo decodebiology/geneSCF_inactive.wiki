@@ -17,6 +17,7 @@ _k_ = genes involved in specific biological function
 
 _N_ = total genes in background
 
+________________________________________________________________________________________________________
 
 n11 = _x_ = User supplied genes involved in specific biological function ; 
  
@@ -26,5 +27,5 @@ n12 = _k_-_x_ = Total genes involved in specific pathway ;
 
 n22 = _N_-_d_-_k_+_m_ = All genes from the genome (background=30,000) except those involved in specific pathway N-d-k+m ; 
 
-npp = _N _ ; All genes from the genome (background=30,000).
+npp = _N_ ; All genes from the genome (background=30,000).
 
