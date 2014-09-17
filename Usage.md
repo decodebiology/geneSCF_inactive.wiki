@@ -15,7 +15,7 @@ _./test_geneSCF_
 You will get output in './test/output/' directory.
 
 
-## Run: 
+## Usage: 
 
 _./geneSCF <OPTIONS> -i=<INPUT FILE> -o=<OUTPUT PATH/FOLDER> -db=<GO_all|GO_BP|GO_MF|GO_CC|KEGG|REACTOME>_
 
