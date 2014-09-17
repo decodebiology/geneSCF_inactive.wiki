@@ -19,7 +19,7 @@ You will get output in './test/output/' directory.
 
 ./geneSCF &lt;OPTIONS&gt;&#32;&#32; -i=&lt;INPUT FILE&gt;&#32;&#32; -o=&lt;OUTPUT PATH/FOLDER&gt;&#32;&#32; -db=&lt;GO_all|GO_BP|GO_MF|GO_CC|KEGG|REACTOME&gt;
 
-### OPTIONS
+###### OPTIONS
 <table cellpadding="10" cellspacing="10" style="width: 100%;">
 <tr><th>Parameters</th><th>Description</th></tr>
 <tr><td>[-i= | --infile=]</td><td>Input file contains list of Entrez GeneIDs or OFFICIAL GENE SYMBOLS.
