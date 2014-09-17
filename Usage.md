@@ -1,3 +1,6 @@
+<a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Introduction">&#60;BACK</a>&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki">HOME&#62;</a>&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki/Statistical-methods-used">NEXT&#62;</a>
+<br>
+
 # Gene Set Clustering based on Functional annotation
 ----------------------------------------------------------------------------
 
@@ -43,3 +46,6 @@ You will get output in './test/output/' directory.
 <tr><td>[-h | --help]</td><td>For displaying this help page.</td></tr>
 
 </table>
+
+<br>
+<a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Introduction">&#60;BACK</a>&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki">HOME&#62;</a>&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki/Statistical-methods-used">NEXT&#62;</a>
