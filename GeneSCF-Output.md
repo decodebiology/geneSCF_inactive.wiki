@@ -13,16 +13,17 @@ Type of database either from <a href="http://geneontology.org/" target="new">Gen
 ######num_of_Genes: 
 Number of genes from user provided input list involved in corresponding biological function.
 
+---------------------------------------------------------
 ######Statistical significance
 ---------------------------------------------------------
-######P-value: 
-######EASE (<a href="http://david.abcc.ncifcrf.gov/content.jsp?file=functional_annotation.html#fisher" target="new">Refer</a>) : 
-######Benjamini and Hochberg (FDR): 
-######Hommel singlewise process: 
-######Bonferroni single-step process: 
-######Hommel singlewise process: 
-######Hochberg step-up process: 
-######Benjamini and Yekutieli: 
+######P-value
+######EASE (<a href="http://david.abcc.ncifcrf.gov/content.jsp?file=functional_annotation.html#fisher" target="new">Refer</a>)
+######Benjamini and Hochberg (FDR)
+######Hommel singlewise process
+######Bonferroni single-step process
+######Hommel singlewise process
+######Hochberg step-up process
+######Benjamini and Yekutieli
 
 <br>
 <a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Introduction">&#60;BACK</a>&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki">HOME&#62;</a>&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki/Statistical-methods-used">NEXT&#62;</a>
