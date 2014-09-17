@@ -16,21 +16,13 @@ Number of genes from user provided input list involved in corresponding biologic
 ######Statistical significance
 ---------------------------------------------------------
 ######P-value: 
-Statistical significance
 ######EASE (<a href="http://david.abcc.ncifcrf.gov/content.jsp?file=functional_annotation.html#fisher" target="new">Refer</a>) : 
-Statistical significance
 ######Benjamini and Hochberg (FDR): 
-Statistical significance
 ######Hommel singlewise process: 
-Statistical significance
 ######Bonferroni single-step process: 
-Statistical significance
 ######Hommel singlewise process: 
-Statistical significance
 ######Hochberg step-up process: 
-Statistical significance
 ######Benjamini and Yekutieli: 
-Statistical significance
 
 <br>
 <a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Introduction">&#60;BACK</a>&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki">HOME&#62;</a>&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki/Statistical-methods-used">NEXT&#62;</a>
