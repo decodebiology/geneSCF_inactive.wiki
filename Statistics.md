@@ -25,7 +25,7 @@ n21 = _d_-_x_ = User supplied genes NOT involved in specific biological function
 
 n12 = _k_ = Total genes in specific biological function ; 
 
-n22 = [ _N_-_d_ ] - [ _k_+_m_ ] = All genes from the genome (background=30,000) except those involved in specific biological function N-d-k+m ; 
+n22 = N - [ _k_+_d_ ] = All genes from the genome (background=30,000) except those involved in specific biological function and deregulated ; 
 
 npp = _N_ ; All genes from the genome (background=30,000).
 
