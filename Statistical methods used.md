@@ -3,7 +3,7 @@
 
 ## P-value calculation
 
-A Fisher's Exact Test is used to find the p-value of enriched biological functions for set of genes using available PERL modules.  
+A Fisher's Exact Test is used to find the p-value of enriched biological functions for set of genes using available PERL modules [<a href="http://www.ncbi.nlm.nih.gov/pubmed/19033363" target=new>PMID:19033363</a>].  
 
 
 <table><tr><td></td><td>User supplied genes</td><td>Background genes</td><td></td></tr>
