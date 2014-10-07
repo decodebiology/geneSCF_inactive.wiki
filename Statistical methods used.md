@@ -34,6 +34,7 @@ n22 = _N_ - [ _k_+_d_ ] = All genes from the genome (Background Default: 30,000 
 
 npp = _N_ ; All genes from the genome (background=30,000).
 
+<b>Perl function:</b> <i>calculateStatistic( n11, n1p, np1, npp ) </i>
 
 ## False discovery rate
 
