@@ -1,1 +1,7 @@
-1. ****Bioinformatics enrichment tools: paths toward the comprehensive functional analysis of large gene lists. [http://www.ncbi.nlm.nih.gov/pubmed/19033363](http://www.ncbi.nlm.nih.gov/pubmed/19033363)
+1. <b>Bioinformatics enrichment tools: paths toward the comprehensive functional analysis of large gene lists.</b> [http://www.ncbi.nlm.nih.gov/pubmed/19033363](http://www.ncbi.nlm.nih.gov/pubmed/19033363)
+
+2. <b>Finishing the euchromatic sequence of the human genome.</b> [http://www.ncbi.nlm.nih.gov/pubmed/15496913](http://www.ncbi.nlm.nih.gov/pubmed/15496913)
+
+3. <b>The Gene Ontology Consortium. Gene ontology: tool for the unification of biology.</b> [http://www.ncbi.nlm.nih.gov/pubmed/10802651](http://www.ncbi.nlm.nih.gov/pubmed/10802651)
+
+4. <b>KEGG-Kyoto encyclopedia of genes and genomes.</b> [http://www.genome.jp/kegg](http://www.genome.jp/kegg)
