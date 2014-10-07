@@ -5,3 +5,7 @@
 3. <b>The Gene Ontology Consortium. Gene ontology: tool for the unification of biology.</b> [http://www.ncbi.nlm.nih.gov/pubmed/10802651](http://www.ncbi.nlm.nih.gov/pubmed/10802651)
 
 4. <b>KEGG-Kyoto encyclopedia of genes and genomes.</b> [http://www.genome.jp/kegg](http://www.genome.jp/kegg)
+
+5. <b>BIOCARTA.</b> [http://www.biocarta.com](http://www.biocarta.com)
+
+6. <b>The Reactome pathway.</b> [http://www.ncbi.nlm.nih.gov/pubmed/24243840](http://www.ncbi.nlm.nih.gov/pubmed/24243840) 
