@@ -41,20 +41,15 @@ npp = _N_ ; All genes from the genome (background=30,000).
 This tool uses different methods to correct the above P-values using available PERL modules. The list of modules used is:
 
 <table><tr><th>Method</th><th>PERL function</th></tr>
-<tr><td>1.</td><td> Benjamini and Hochberg </td><td>BH(array[p-value])</td></tr>
-<tr><td>1.</td><td> Hommel singlewise process </td><td>holm(array[p-value])</td></tr>
-<tr><td>1.</td><td> Bonferroni single-step process </td><td>bonferroni(array[p-value])</td></tr>
-<tr><td>1.</td><td> Hommel singlewise process </td><td>hommel(array[p-value])</td></tr>
-<tr><td>1.</td><td> Hochberg step-up process </td><td>hochberg(array[p-value])</td></tr>
-<tr><td>1.</td><td> Benjamini and Yekutieli </td><td>BY(array[p-value])</td></tr>
+<tr><td>1.</td><td> Benjamini and Hochberg </td><td><i><b>BH</b>(array[p-value])</i></td></tr>
+<tr><td>2.</td><td> Hommel singlewise process </td><td><i><b>holm</b>(array[p-value])</i></td></tr>
+<tr><td>3.</td><td> Bonferroni single-step process </td><td><i><b>bonferroni</b>(array[p-value])</i></td></tr>
+<tr><td>4.</td><td> Hommel singlewise process </td><td><i><b>hommel</b>(array[p-value])</i></td></tr>
+<tr><td>5.</td><td> Hochberg step-up process </td><td><i><b>hochberg</b>(array[p-value])</i></td></tr>
+<tr><td>6.</td><td> Benjamini and Yekutieli </td><td><i><b>BY</b>(array[p-value])</i></td></tr>
 </table>
 
-$bhres = BH($p);
-$holmres = holm($p);
-$bfres=bonferroni($p);
-$hommel=hommel($p);
-$hochberg=hochberg($p);
-$byres=BY($p);
+
 
 
 <br>
