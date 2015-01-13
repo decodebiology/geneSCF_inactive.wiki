@@ -46,6 +46,10 @@ You will get output in './test/output/' directory.
 <tr><td>[-h | --help]</td><td>For displaying this help page.</td></tr>
 
 </table>
+###### Cite using
+
+Link: https://github.com/santhilalsubhash/geneSCF.git<br>
+Author: Santhilal Subhash
 
 <br>
 <a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Introduction">&#60;BACK</a>&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki">HOME&#62;</a>&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki/Statistical-methods-used">NEXT&#62;</a>
