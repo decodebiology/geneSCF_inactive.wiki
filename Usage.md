@@ -48,8 +48,11 @@ You will get output in './test/output/' directory.
 </table>
 ###### Cite using
 
-Link: https://github.com/santhilalsubhash/geneSCF.git<br>
-Author: Santhilal Subhash
+
+MEG3 long noncoding RNA regulates TGF-β pathway genes through formation of RNA-DNA triplex structures.
+
+Mondal T, Subhash S, Vaid R, Enroth S, Sireesha K , Reinius B, Mitra S, Mohammed A, James AR, Hoberg E, Moustakas A, Gyllensten U, Jones S, Gustafsson C, Sims AH, Westerlund F, Gorab E and Chandrasekhar Kanduri.Nature communications 2015
+
 
 <br>
 <a href="https://github.com/santhilalsubhash/geneSCF/wiki/GeneSCF-Introduction">&#60;BACK</a>&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki">HOME&#62;</a>&#32;&#124;&#32;<a href="https://github.com/santhilalsubhash/geneSCF/wiki/Statistical-methods-used">NEXT&#62;</a>
