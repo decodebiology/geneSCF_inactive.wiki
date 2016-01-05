@@ -1,1 +1,0 @@
-We have compared the results from GeneSCF with available gene enrichment tools. The results will available soon....<a href="https://github.com/santhilalsubhash/geneSCF/wiki">Home</a>
